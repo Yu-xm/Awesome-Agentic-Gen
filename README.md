@@ -41,6 +41,7 @@ If you know of a paper that should be included, feel free to **open an issue or 
 
 | Title | Paper Link | Venue |
 |---|---|---|
+| AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation | [arXiv:2609.35530](https://arxiv.org/abs/2609.35530) | — |
 | AgenticGen: Reward-Guided Agentic Video Generation for Advertising | [arXiv:2609.09187](https://arxiv.org/abs/2609.09187) | — |
 
 ### 2026-08
